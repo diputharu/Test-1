@@ -146,7 +146,10 @@ label {
   border-radius: 10px;
 }
 .contact-section button:active {
-  border: 5px solid black;
+  transform:scale(0.9);
+}
+.contact-section button:focus{
+    border:0;
 }
 
 
@@ -225,6 +228,7 @@ margin-bottom:25px;
   height:10%;
   border-radius:15px;
   background-color:green;
+  border:0;
 }
 .log-box button:focus{
   border:0;
